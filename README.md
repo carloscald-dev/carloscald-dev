@@ -20,4 +20,4 @@ Engineer experienced in real-time critical systems monitoring and inventory oper
 ---
 
 ### Featured Repository
-- **[n8n-ai-automation-portfolio](https://github.com/carloscald-dev/n8n-ai-automation-portfolio)** — Curated collection of n8n workflows: Multimodal WhatsApp AI Agent (Redis), MCP Office Assistant, RAG Knowledge System (Supabase + Cohere), PDF Invoice OCR, AI CV Screener, and Python POS.
+- **[n8n-ai-automation-portfolio](https://github.com/carloscald-dev/n8n-ai-automation-portfolio)** — Curated collection of n8n workflows: Odoo CRM + n8n AI Lead Bridge, Multimodal WhatsApp AI Agent (Redis), MCP Office Assistant, RAG Knowledge System (Supabase + Cohere), PDF Invoice OCR, AI CV Screener, and Python POS.
