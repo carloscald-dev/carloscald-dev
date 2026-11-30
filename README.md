@@ -7,7 +7,7 @@ Engineer experienced in real-time critical systems monitoring and inventory oper
 - **Portfolio:** [carloscald-dev.github.io](https://carloscald-dev.github.io)
 - **LinkedIn:** [linkedin.com/in/carloscalderonengineer](https://www.linkedin.com/in/carloscalderonengineer/)
 - **Location:** Santa Cruz, Bolivia (GMT-4 · Available for Remote Work)
-- **Email:** carlos.calderon19@outlook.com
+- **Email:** carloscalderon.dev@gmail.com
 
 ---
 
