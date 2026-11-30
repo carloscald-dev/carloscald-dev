@@ -1,6 +1,6 @@
 # Carlos Calderón
 
-**Automation & AI Agents Specialist (n8n · MCP · RAG) | Odoo ERP Implementer | Python**
+**Workflow Automation (n8n · MCP · RAG) | Odoo ERP Implementation | Python**
 
 Engineer experienced in real-time critical systems monitoring and inventory operations, building scalable **n8n automation workflows**, **multimodal AI agents**, **API integrations**, and **Odoo ERP (v18–v20)** business solutions.
 
